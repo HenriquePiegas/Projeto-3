@@ -1,9 +1,10 @@
 function iniciarPrograma() {
+//CRIAÇÃO DE DUAS VARIAVEIS E PEDIDO PROMPT//
 let numero1 = (prompt("Introduz o primeiro número:"));
 let numero2 = (prompt("Introduz o segundo número:"));
-
+//ATRIBUIR VARIAVEL À SOMA DOS DOIS NUMEROS "resultado"//
 let resultado = numero1 + numero2;
-
+//ALERTAR O RESULTADO//
 alert(resultado);
 document.getElementById("numero1").textContent = numero1;
 document.getElementById("numero2").textContent = numero2;
