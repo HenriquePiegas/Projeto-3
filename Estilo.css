@@ -2,17 +2,22 @@
 
 body {
 background-color: #101827;
+/*COR DO FUNDO*/
 color: #e5e7eb;
 font-family: Arial;
 text-align: center;
+/*ALINHA O TEXTO PARA O CENTRO*/
 min-height: 100vh;
+
 padding: 80px 20px;
+/*DELIMITA UM ESPAÇAMENTO EXTERIOR DOS OUTROS ELEMENTOS*/
 }
 
 /* TÍTULO PRINCIPAL */
 h1 {
 color: #38bdf8;
 font-size: 36px;
+/*TAMANHO DA LETRA*/
 margin-bottom: 40px;
 /*DISTÂNCIA ENTRE O ELEMENTO DE BAIXO*/
 }
@@ -21,7 +26,9 @@ margin-bottom: 40px;
 p {
 color: #cbd5e1;
 font-size: 18px;
+/*TAMANHO DA LETRA*/
 line-height: 1.6;
+/*ALTURA DA LINHA (SEPARA ELEMENTOS)*/
 margin-bottom: 60px;
 /*DISTÂNCIA ENTRE O ELEMENTO DE BAIXO*/
 }
@@ -31,17 +38,22 @@ button {
 background-color: #0284c7;
 color: white;
 border: none;
+/*RETIRA A BORDA, DEIXANDO O BOTÃO TODO AZUL*/
 padding: 14px 30px;
-/*DEFINE O TAMANHO DO BOTÃO*/
+/*DEFINE O TAMANHO DO BOTÃO, 14px VERTICAIS E 30px HORIZONTAIS*/
 border-radius: 8px;
+/*ARREDONDA OS CANTOS DO BOTÃO*/
 font-size: 16px;
+/*TAMANHO DA LETRA*/
 font-weight: bold;
+/*METE A LETRA EM BOLD*/
 cursor: pointer;
+/*MUDA O RATO PARA POINTER, INDICANDO Q É CLICÁVEL*/
 transition: 0.3s;
 /*TEMPO DE TRANSIÇÃO QUANDO O RATO DÁ HOVER*/
 }
 
-/* EFEITO AO PASSAR O RATO */
+/* EFEITO AO PASSAR O RATO NO BOTÃO */
 button:hover {
 background-color: #38bdf8;
 /* COR QUE FICA QUANDO O RATO DÁ HOVER*/
@@ -51,12 +63,14 @@ transform: scale(1.05);
 /* CARTÃO DE RESULTADOS */
 .caixa-resultado {
 background-color: #1e293b;
-max-width: 500px;
-margin: 40px auto;
+margin: 40px;
+/*DISTÂNCIA ENTRE OS ELEMENTOS DE CIMA E DE BAIXO*/
 padding: 30px;
+/*TAMANHO DO BOTÃO*/
 border-radius: 12px;
-border: 1px solid #334155;
+/*ARREDONDA OS CANTOS DO CARTÃO*/
 text-align: left;
+/*ALINHA O TEXTO PARA A ESQUERDA*/
 }
 
 /* TÍTULO DO CARTÃO */
@@ -72,14 +86,14 @@ color: #cbd5e1;
 margin-bottom: 15px;
 }
 
-/* RESULTADO FINAL */
+/* CAIXA DO RESULTADO FINAL */
 .resultado-final {
 background-color: #0f172a;
 padding: 15px;
 border-radius: 8px;
 margin-top: 20px;
-}
-
+/*DISTÂNCIA DO TOPO*/
+/*TEXTO DO RESULTADO FINAL*/
 .resultado-final span {
 color: #38bdf8;
 font-weight: bold;
